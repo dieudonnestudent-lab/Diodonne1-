@@ -1,0 +1,8 @@
+{
+  "name": "Remix DAD Online",
+  "description": "Multilingual social news and educational platform featuring sports, education, general news, multimedia sharing, and editorial moderation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
